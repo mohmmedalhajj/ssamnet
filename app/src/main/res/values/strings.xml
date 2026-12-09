@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">سام نت</string>
+    <string name="app_tagline">شبكة سام نت اللاسلكية</string>
+    <string name="app_logo_desc">شعار شبكة سام نت اللاسلكية</string>
+    <string name="sandbox_mode_badge">وضع تجريبي (بيانات محلية اختبارية)</string>
+    <string name="error_network_unavailable">تعذر الاتصال بالخادم، يرجى التحقق من الشبكة والمحاولة مجدداً.</string>
+    <string name="error_invalid_credentials">بيانات الدخول غير صحيحة أو انتهت الجلسة.</string>
+    <string name="offline_vault_notice">التخزين المحلي المشفر مرتبط بهذا الجهاز فقط؛ عند تغيير الجهاز أو مسح بيانات التطبيق يلزم تسجيل الدخول وإعادة المزامنة.</string>
+</resources>

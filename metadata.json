@@ -1,0 +1,6 @@
+{
+  "name": "سام نت",
+  "description": "تطبيق شبكة سام نت اللاسلكية لاستعراض الشبكات وشراء كروت الإنترنت وإدارة المخزون والطلبات والتقارير",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

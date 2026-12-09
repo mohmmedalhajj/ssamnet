@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude device-bound Keystore-encrypted offline cards and auth sessions -->
+    <exclude domain="file" path="samnet_cards_vault.enc" />
+    <exclude domain="datastore" path="samnet_session.preferences_pb" />
+</full-backup-content>
